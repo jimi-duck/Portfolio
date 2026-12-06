@@ -23,10 +23,10 @@
      if it ever becomes a page worth being found cold. One without the other is
      half a decision. -->
 <meta name="robots" content="noindex, nofollow">
-<meta name="description" content="Four things I made with AI tools: Roam, a running route planner, Wayward, a space game, a seasonal produce calendar and an iPhone app for fuel prices.">
+<meta name="description" content="Four things I made with AI tools: Wayward, a space game, Roam, a running route planner, a seasonal produce calendar and an iPhone app for fuel prices.">
 <meta property="og:type" content="website">
 <meta property="og:title" content="AI experiments · James Ciclitira">
-<meta property="og:description" content="Four things I made with AI tools: Roam, a running route planner, Wayward, a space game, a seasonal produce calendar and an iPhone app for fuel prices.">
+<meta property="og:description" content="Four things I made with AI tools: Wayward, a space game, Roam, a running route planner, a seasonal produce calendar and an iPhone app for fuel prices.">
 <meta property="og:image" content="https://www.jciclitira.com/img/wayward-menu.jpg">
 <meta property="og:url" content="https://www.jciclitira.com/lab.html">
 <!-- Self-referencing, like every other page. It does nothing while the robots
@@ -101,12 +101,12 @@
     <a href="index.html" class="back">← All work</a>
     <p class="eyebrow">Side projects · 2026</p>
     <h1 class="cs-title is-long">AI experiments</h1>
-    <p class="cs-tagline">A route-planning runner’s map, a space game for the browser, a seasonal produce calendar and an iPhone app for fuel prices. Four things I made with AI tools, outside client work.</p>
+    <p class="cs-tagline">A space game for the browser, a route-planning runner’s map, a seasonal produce calendar and an iPhone app for fuel prices. Four things I made with AI tools, outside client work.</p>
   </div>
   <div class="meta-grid">
     <div class="meta-item"><label>Tools</label><p>ChatGPT · Lovable · Claude</p></div>
     <div class="meta-item"><label>Year</label><p>2026</p></div>
-    <div class="meta-item"><label>Try them</label><p><a class="tlink" href="https://roam.jimi-duck.workers.dev/" target="_blank" rel="noopener">Roam ↗︎</a> · <a class="tlink" href="https://wayward.jimi-duck.workers.dev/" target="_blank" rel="noopener">Wayward ↗︎</a> · <a class="tlink" href="https://chimerical-shortbread-708934.netlify.app/" target="_blank" rel="noopener">Erntereif ↗︎</a></p></div>
+    <div class="meta-item"><label>Try them</label><p><a class="tlink" href="https://wayward.jimi-duck.workers.dev/" target="_blank" rel="noopener">Wayward ↗︎</a> · <a class="tlink" href="https://roam.jimi-duck.workers.dev/" target="_blank" rel="noopener">Roam ↗︎</a> · <a class="tlink" href="https://chimerical-shortbread-708934.netlify.app/" target="_blank" rel="noopener">Erntereif ↗︎</a></p></div>
   </div>
 </header>
 
@@ -114,8 +114,8 @@
      projects instead of problem / what I did / result: read only this and you
      know what is on the page. Each cell jumps to its section. -->
 <dl class="glance lab-index" data-reveal>
-  <div><dt><a href="#roam">01 · Roam ↓</a></dt><dd>Running routes past sights you’d miss, without accounts or GPS bloat.</dd></div>
-  <div><dt><a href="#wayward">02 · Wayward ↓</a></dt><dd>A 3D space-survival game for desktop and phone browsers. Still being built.</dd></div>
+  <div><dt><a href="#wayward">01 · Wayward ↓</a></dt><dd>A 3D space-survival game for desktop and phone browsers. Still being built.</dd></div>
+  <div><dt><a href="#roam">02 · Roam ↓</a></dt><dd>Running routes past sights you’d miss, without accounts or GPS bloat.</dd></div>
   <div><dt><a href="#erntereif">03 · Erntereif ↓</a></dt><dd>A seasonal calendar of what’s being harvested near you, month by month.</dd></div>
   <div><dt><a href="#tanken">04 · Tanken ↓</a></dt><dd>An iPhone app for German fuel prices, and whether to fill up now or wait.</dd></div>
 </dl>
@@ -128,14 +128,83 @@
      Wayward sits on the dark band because the game is dark: its screenshots
      read as part of the band rather than as black rectangles on paper. -->
 
+<!-- ═══ 01 · WAYWARD — DARK BAND ═══════════════════════ -->
+<!-- First on the page. Still being built. It lives in its own repo
+     and deploys on its own, so this entry links out rather than opening
+     anything over the page. -->
+<div class="dark-band is-night" id="wayward" data-reveal>
+  <div class="dark-band-inner">
+    <p class="lbl"><span class="lbl-n">01</span>Wayward</p>
+    <div class="two is-wide is-top">
+      <h2>An ore hauler, a buried secret, <em>a long way to go.</em></h2>
+      <div>
+        <p class="lede">A 3D space-survival space opera built for mobile and desktop browsers. You pilot an aging ore hauler on the run from the authorities: mine asteroids for fuel, refit your ship, and try to stay one jump ahead.</p>
+        <a class="lab-cta" href="https://wayward.jimi-duck.workers.dev/" target="_blank" rel="noopener"><span class="cta-t">Play Wayward ↗︎</span></a>
+      </div>
+    </div>
+
+    <dl class="glance is-inset">
+      <div><dt>The brief</dt><dd>A 3D space game with a story behind it, that runs in a phone browser as well as on a desktop.</dd></div>
+      <div><dt>The hard part</dt><dd>Getting the story down. Playtesting every draft, pushing the AI to make both the narrative and gameplay work, while balancing visuals and performance.</dd></div>
+      <div><dt>Built with</dt><dd>TypeScript and Three.js. Its own repo, deployed on its own.</dd></div>
+    </dl>
+
+    <!-- The game's own screens, from the menu to the refit bay, as one large
+         stage. The thumbnails are tabs (arrows move between them); each scene
+         still opens full size in the lightbox. Without script the five are
+         shown one under the next. swiss.js: scenes(). -->
+    <div class="ww" data-scenes>
+      <div class="ww-stage">
+      <figure class="ww-scene is-on" id="ww-s0" role="tabpanel" aria-labelledby="ww-t0">
+        <img class="img" src="img/wayward-menu.jpg" alt="The Wayward main menu: the logo and the line Keep moving, with New Journey, Arcade Mode and Settings, over the yellow ore hauler leaving an asteroid field beside an orbital station" width="1600" height="900">
+        <figcaption class="cap">Mine. Survive. Stay off the grid.</figcaption>
+      </figure>
+      <figure class="ww-scene" id="ww-s1" role="tabpanel" aria-labelledby="ww-t1">
+        <img class="img" src="img/wayward-black-hole.jpg" alt="Flying behind the yellow Wayward, shield up, past a black hole in a red and blue nebula, with drifting rocks, a small purple planet and a ring-shaped station overhead" loading="lazy" width="1600" height="900">
+        <figcaption class="cap">Past a black hole, with a station overhead</figcaption>
+      </figure>
+      <figure class="ww-scene" id="ww-s2" role="tabpanel" aria-labelledby="ww-t2">
+        <img class="img" src="img/wayward-ringed-planet.jpg" alt="The Wayward, shield up, threading between large rocks in an amber and teal nebula, with a ringed planet, a small moon and a drifting wreck behind it" loading="lazy" width="1600" height="900">
+        <figcaption class="cap">Through the rocks by a ringed planet</figcaption>
+      </figure>
+      <figure class="ww-scene" id="ww-s3" role="tabpanel" aria-labelledby="ww-t3">
+        <img class="img" src="img/wayward-dock.jpg" alt="Docked at Frontier Supply: Cyrite, jump fluid, supplies and hull at the top, then the refit bay, buy jump fluid, buy supplies and hull repair, a recommended purchase, and the next stop, Brasgrove, needing 8 more jump fluid" loading="lazy" width="1600" height="900">
+        <figcaption class="cap">Docked. Cyrite buys jump fluid, supplies and hull plates, and the dock says what the next jump needs</figcaption>
+      </figure>
+      <figure class="ww-scene" id="ww-s4" role="tabpanel" aria-labelledby="ww-t4">
+        <img class="img" src="img/wayward-refit.jpg" alt="The refit bay: categories down the left, the ship with its fitting points marked, and three suggested upgrades, Hull Arc Emitter, Long-Range Array and Cargo Racks, each costing 20 Cyrite, above power, mass and heat bars" loading="lazy" width="1600" height="900">
+        <figcaption class="cap">The refit bay suggests three upgrades for the ship you have</figcaption>
+      </figure>
+      </div>
+      <div class="ww-thumbs" role="tablist" aria-label="Wayward screens">
+      <button class="ww-th" type="button" role="tab" id="ww-t0" aria-controls="ww-s0" aria-selected="true">
+        <img src="img/wayward-menu.jpg" alt="" loading="lazy" width="1600" height="900"><span>Menu</span>
+      </button>
+      <button class="ww-th" type="button" role="tab" id="ww-t1" aria-controls="ww-s1" aria-selected="false" tabindex="-1">
+        <img src="img/wayward-black-hole.jpg" alt="" loading="lazy" width="1600" height="900"><span>Black hole</span>
+      </button>
+      <button class="ww-th" type="button" role="tab" id="ww-t2" aria-controls="ww-s2" aria-selected="false" tabindex="-1">
+        <img src="img/wayward-ringed-planet.jpg" alt="" loading="lazy" width="1600" height="900"><span>Ringed planet</span>
+      </button>
+      <button class="ww-th" type="button" role="tab" id="ww-t3" aria-controls="ww-s3" aria-selected="false" tabindex="-1">
+        <img src="img/wayward-dock.jpg" alt="" loading="lazy" width="1600" height="900"><span>Docked</span>
+      </button>
+      <button class="ww-th" type="button" role="tab" id="ww-t4" aria-controls="ww-s4" aria-selected="false" tabindex="-1">
+        <img src="img/wayward-refit.jpg" alt="" loading="lazy" width="1600" height="900"><span>Refit</span>
+      </button>
+      </div>
+    </div>
+  </div>
+</div>
+
 <div class="body">
 
-  <!-- ═══ 01 · ROAM ═══════════════════════════════════════ -->
-  <!-- First because it is the newest, and the one the page now opens on. The
+  <!-- ═══ 02 · ROAM ═══════════════════════════════════════ -->
+  <!-- Straight after Wayward. The
        map is the section: Roam's own loops from Rosenthaler Platz on Roam's own
        map data, then four screens of the same 8 km loop in the app. -->
   <section class="section" id="roam" data-reveal>
-    <p class="lbl"><span class="lbl-n">01</span>Roam</p>
+    <p class="lbl"><span class="lbl-n">02</span>Roam</p>
     <div class="two is-wide is-top">
       <h2>Discover a city, <em>one run at a time.</em></h2>
       <div>
@@ -292,77 +361,6 @@
   </section>
 
 </div>
-
-<!-- ═══ 02 · WAYWARD — DARK BAND ═══════════════════════ -->
-<!-- Straight after Roam, and like it still being built. It lives in its own repo
-     and deploys on its own, so this entry links out rather than opening
-     anything over the page. -->
-<div class="dark-band is-night" id="wayward" data-reveal>
-  <div class="dark-band-inner">
-    <p class="lbl"><span class="lbl-n">02</span>Wayward</p>
-    <div class="two is-wide is-top">
-      <h2>An ore hauler, a buried secret, <em>a long way to go.</em></h2>
-      <div>
-        <p class="lede">A 3D space-survival space opera built for mobile and desktop browsers. You pilot an aging ore hauler on the run from the authorities: mine asteroids for fuel, refit your ship, and try to stay one jump ahead.</p>
-        <a class="lab-cta" href="https://wayward.jimi-duck.workers.dev/" target="_blank" rel="noopener"><span class="cta-t">Play Wayward ↗︎</span></a>
-      </div>
-    </div>
-
-    <dl class="glance is-inset">
-      <div><dt>The brief</dt><dd>A 3D space game with a story behind it, that runs in a phone browser as well as on a desktop.</dd></div>
-      <div><dt>The hard part</dt><dd>Getting the story down. Playtesting every draft, pushing the AI to make both the narrative and gameplay work, while balancing visuals and performance.</dd></div>
-      <div><dt>Built with</dt><dd>TypeScript and Three.js. Its own repo, deployed on its own.</dd></div>
-    </dl>
-
-    <!-- The game's own screens, from the menu to the refit bay, as one large
-         stage. The thumbnails are tabs (arrows move between them); each scene
-         still opens full size in the lightbox. Without script the five are
-         shown one under the next. swiss.js: scenes(). -->
-    <div class="ww" data-scenes>
-      <div class="ww-stage">
-      <figure class="ww-scene is-on" id="ww-s0" role="tabpanel" aria-labelledby="ww-t0">
-        <img class="img" src="img/wayward-menu.jpg" alt="The Wayward main menu: the logo and the line Keep moving, with New Journey, Arcade Mode and Settings, over the yellow ore hauler leaving an asteroid field beside an orbital station" width="1600" height="900">
-        <figcaption class="cap">Mine. Survive. Stay off the grid.</figcaption>
-      </figure>
-      <figure class="ww-scene" id="ww-s1" role="tabpanel" aria-labelledby="ww-t1">
-        <img class="img" src="img/wayward-arrival.jpg" alt="Arriving at Hollis, a mining stop: the Wayward, shield up, among drifting rocks with a ringed blue planet behind it and the name Hollis across the bottom" loading="lazy" width="1600" height="900">
-        <figcaption class="cap">Arriving at Hollis, a mining stop</figcaption>
-      </figure>
-      <figure class="ww-scene" id="ww-s2" role="tabpanel" aria-labelledby="ww-t2">
-        <img class="img" src="img/wayward-mining.jpg" alt="In flight behind the Wayward, its shield up, facing a blue planet. Two violet Cyrite rocks are marked, one at 520 m, and the contract panel reads Laser the Cyrite rock, hold space to fire your lasers. Hull, jump fluid, cargo and energy run down the right" loading="lazy" width="1600" height="900">
-        <figcaption class="cap">Cerro, under Custody control. Laser the Cyrite rock, then head for the jump gate</figcaption>
-      </figure>
-      <figure class="ww-scene" id="ww-s3" role="tabpanel" aria-labelledby="ww-t3">
-        <img class="img" src="img/wayward-dock.jpg" alt="Docked at Frontier Supply: Cyrite, jump fluid, supplies and hull at the top, then the refit bay, buy jump fluid, buy supplies and hull repair, a recommended purchase, and the next stop, Brasgrove, needing 8 more jump fluid" loading="lazy" width="1600" height="900">
-        <figcaption class="cap">Docked. Cyrite buys jump fluid, supplies and hull plates, and the dock says what the next jump needs</figcaption>
-      </figure>
-      <figure class="ww-scene" id="ww-s4" role="tabpanel" aria-labelledby="ww-t4">
-        <img class="img" src="img/wayward-refit.jpg" alt="The refit bay: categories down the left, the ship with its fitting points marked, and three suggested upgrades, Hull Arc Emitter, Long-Range Array and Cargo Racks, each costing 20 Cyrite, above power, mass and heat bars" loading="lazy" width="1600" height="900">
-        <figcaption class="cap">The refit bay suggests three upgrades for the ship you have</figcaption>
-      </figure>
-      </div>
-      <div class="ww-thumbs" role="tablist" aria-label="Wayward screens">
-      <button class="ww-th" type="button" role="tab" id="ww-t0" aria-controls="ww-s0" aria-selected="true">
-        <img src="img/wayward-menu.jpg" alt="" loading="lazy" width="1600" height="900"><span>Menu</span>
-      </button>
-      <button class="ww-th" type="button" role="tab" id="ww-t1" aria-controls="ww-s1" aria-selected="false" tabindex="-1">
-        <img src="img/wayward-arrival.jpg" alt="" loading="lazy" width="1600" height="900"><span>Arrival</span>
-      </button>
-      <button class="ww-th" type="button" role="tab" id="ww-t2" aria-controls="ww-s2" aria-selected="false" tabindex="-1">
-        <img src="img/wayward-mining.jpg" alt="" loading="lazy" width="1600" height="900"><span>Mining</span>
-      </button>
-      <button class="ww-th" type="button" role="tab" id="ww-t3" aria-controls="ww-s3" aria-selected="false" tabindex="-1">
-        <img src="img/wayward-dock.jpg" alt="" loading="lazy" width="1600" height="900"><span>Docked</span>
-      </button>
-      <button class="ww-th" type="button" role="tab" id="ww-t4" aria-controls="ww-s4" aria-selected="false" tabindex="-1">
-        <img src="img/wayward-refit.jpg" alt="" loading="lazy" width="1600" height="900"><span>Refit</span>
-      </button>
-      </div>
-    </div>
-  </div>
-</div>
-
-<div class="body">
 
   <!-- ═══ 03 · ERNTEREIF ══════════════════════════════════ -->
   <!-- The job story that used to open this section in quotes is now the
