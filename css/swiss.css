@@ -600,6 +600,7 @@ body.menu-on{overflow:hidden}
    verb phrase that says what I did, so a skimmer reads company line, then my
    part, and can stop there. Ink rather than --ink-2 so the weight and the tone
    agree. */
+.wproj-d+.wproj-d{margin-top:.9rem}
 .wproj-d strong{font-weight:700;color:var(--ink)}
 
 /* Meta row — the emphasis mechanism that replaces bolded runs inside the copy.
