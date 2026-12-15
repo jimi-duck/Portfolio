@@ -888,6 +888,7 @@ body.grid-on #gridhint{display:block}
    words; it now carries one sentence and is sized like it matters. */
 .cs-tagline{font-size:clamp(1.1rem,1.45vw,1.36rem);line-height:1.45;letter-spacing:-.01em;
   color:var(--ink-2);max-width:40ch}
+.cs-tagline+.cs-tagline{margin-top:.75em}
 .meta-grid{display:grid;gap:0;border-top:1px solid var(--ink)}
 .meta-item{padding:.8rem 0;border-bottom:1px solid var(--rule-2)}
 .meta-item label{display:block;font-size:var(--t-lab);letter-spacing:var(--tr-lab);text-transform:uppercase;color:var(--mute);margin-bottom:.3rem}
